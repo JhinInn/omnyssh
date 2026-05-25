@@ -7,6 +7,13 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ---
 
+## Unreleased
+
+### Features
+- **Legacy SSH server compatibility**: Native `russh` sessions and interactive system-SSH terminals now keep modern algorithms first while allowing fallback to older SSH-2 algorithms such as `ssh-rsa`, `diffie-hellman-group14-sha1`, `diffie-hellman-group1-sha1`, CBC/3DES ciphers, and `hmac-sha1` for aging servers and network appliances.
+
+---
+
 ## 1.0.3 — 2026-05-21
 
 ### Features

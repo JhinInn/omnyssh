@@ -108,6 +108,7 @@ impl PtySession {
         // Build SSH command (same flags as the former connect_system_ssh).
         let mut cmd = CommandBuilder::new("ssh");
         cmd.args(["-o", "ConnectTimeout=10"]);
+        cmd.args(crate::ssh::compat::OPENSSH_LEGACY_OPTIONS);
         // Ensure the remote side allocates a PTY (-t) for interactive use.
         cmd.arg("-t");
         if host.port != 22 {

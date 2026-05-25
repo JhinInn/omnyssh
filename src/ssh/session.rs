@@ -124,6 +124,7 @@ impl SshSession {
     /// - Network error
     pub async fn connect(host: &Host) -> anyhow::Result<Self> {
         let config = Arc::new(client::Config {
+            preferred: crate::ssh::compat::legacy_friendly_preferred(),
             inactivity_timeout: Some(Duration::from_secs(30)),
             keepalive_interval: Some(Duration::from_secs(15)),
             keepalive_max: 3,

@@ -5,6 +5,7 @@
 /// Smart Server Context with service discovery, and Auto SSH Key Setup
 /// for secure authentication.
 pub mod client;
+pub mod compat;
 pub mod discovery;
 pub mod key_setup;
 pub mod metrics;
